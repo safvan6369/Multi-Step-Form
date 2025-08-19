@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multi-step Form</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="step active">
+        <span class="circle">1</span>
+        <div class="step-info">
+          <p class="step-text">STEP 1</p>
+          <p class="step-title">Your Info</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="circle">2</span>
+        <div class="step-info">
+          <p class="step-text">STEP 2</p>
+          <p class="step-title">Select Plan</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="circle">3</span>
+        <div class="step-info">
+          <p class="step-text">STEP 3</p>
+          <p class="step-title">Add-ons</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="circle">4</span>
+        <div class="step-info">
+          <p class="step-text">STEP 4</p>
+          <p class="step-title">Summary</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Form Content -->
+    <section class="form-section">
+      <h1>Personal info</h1>
+      <p>Please provide your name, email address, and phone number.</p>
+      <form>
+        <label>
+          Name
+          <input type="text" placeholder="e.g. Safvan King" required>
+        </label>
+        <label>
+          Email Address
+          <input type="email" placeholder="e.g. safvanking@lorem.com" required>
+        </label>
+        <label>
+          Phone Number
+          <input type="tel" placeholder="e.g. +1 234 567 890" required>
+        </label>
+        <button type="submit" class="next-btn">Next Step</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
